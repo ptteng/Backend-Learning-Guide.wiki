@@ -208,37 +208,39 @@ Spring整合mybatis原理：https://link.zhihu.com/?target=https%3A//blog.csdn.n
 
 JUnit:
 
-JUnit4简介
+JUnit4简介：https://link.zhihu.com/?target=https%3A//blog.csdn.net/u011054333/article/details/54565664
 
-在Eclipse中使用JUnit4进行单元测试(初级篇)
 
-Spring Test +JUnit完美组合
+在Eclipse中使用JUnit4进行单元测试(初级篇)：https://link.zhihu.com/?target=https%3A//blog.csdn.net/andycpp/article/details/1327147/
+
+
+Spring Test +JUnit完美组合：https://link.zhihu.com/?target=https%3A//blog.csdn.net/shan9liang/article/details/40452469
 
 
 
 Log4j:
 
-Log4j详细使用教程
+Log4j详细使用教程https://link.zhihu.com/?target=http%3A//www.codeceo.com/article/log4j-usage.html
 
-Log4j 2使用教程
+Log4j 2使用教程https://link.zhihu.com/?target=http%3A//www.cnblogs.com/leo-lsw/p/log4j2tutorial.html
 
-如何打印有效的日志
+如何打印有效的日志https://link.zhihu.com/?target=https%3A//www.jianshu.com/p/d763218f9aaa
 
 
 
 Debug:
 
-IDEA debug断点调试技巧与总结详解篇
+IDEA debug断点调试技巧与总结详解篇https://link.zhihu.com/?target=https%3A//blog.csdn.net/qq_27093465/article/details/64124330
 
-Eclipse断点调试基础
+Eclipse断点调试基础https://link.zhihu.com/?target=https%3A//blog.csdn.net/phenixyf/article/details/51880973
 
 
 
 部署项目到远程服务器:
 
-在Linux上部署带有jar包的JAVA项目(使用eclipse打包)
+在Linux上部署带有jar包的JAVA项目(使用eclipse打包)https://link.zhihu.com/?target=https%3A//www.cnblogs.com/chuangshi96/p/7103689.html
 
-IDEA打包java可执行的jar包
+IDEA打包java可执行的jar包https://link.zhihu.com/?target=https%3A//www.cnblogs.com/blog5277/p/5920560.html
 
 
 
@@ -260,20 +262,21 @@ IDEA打包java可执行的jar包
 
 异常:
 
-[深入理解java异常处理机制](https://blog.csdn.net/hguisu/article/details/6155636)
 
-[什么时候使用Try/ Catch](http://www.cnblogs.com/huangfenggu/p/4503803.html)
+深入理解java异常处理机制https://link.zhihu.com/?target=https%3A//blog.csdn.net/hguisu/article/details/6155636
 
+什么时候使用Try/ Catch  https://link.zhihu.com/?target=http%3A//www.cnblogs.com/huangfenggu/p/4503803.html
 
 
 数据库性能:
 
-[https://blog.csdn.net/qy1387/article/details/7946712](数据库插入大量数据性能测试--批处理+事物vs普通插入)
+数据库插入大量数据性能测试--批处理+事物vs普通插入https://link.zhihu.com/?target=https%3A//blog.csdn.net/qy1387/article/details/7946712
+
+在大量数据中进行查询,有无索引查询的速度效果测试https://link.zhihu.com/?target=https%3A//blog.csdn.net/caojiaxin19970801/article/details/78563051
+
+百万级数据优化https://link.zhihu.com/?target=https%3A//www.cnblogs.com/jiahaoJAVA/p/6748093.html
 
 
-[https://blog.csdn.net/caojiaxin19970801/article/details/78563051](在大量数据中进行查询,有无索引查询的速度效果测试)
-
-[https://link.zhihu.com/?target=https%3A//www.cnblogs.com/jiahaoJAVA/p/6748093.html](百万级数据优先)
 
 
 
@@ -285,13 +288,13 @@ IDEA打包java可执行的jar包
 
 Java基础语法:
 
-[http://wiki.jikexueyuan.com/project/java/](Java语言快速入门(极客学院))
+Java语言快速入门(极客学院)https://link.zhihu.com/?target=http%3A//wiki.jikexueyuan.com/project/java/
 
-[https://link.zhihu.com/?target=http%3A//www.runoob.com/java/java-properties-class.html](Java基础语法(菜鸟教程))
+Java基础语法(菜鸟教程)https://link.zhihu.com/?target=http%3A//www.runoob.com/java/java-properties-class.html
 
-[https://link.zhihu.com/?target=http%3A//www.jb51.net/books/155936.html](疯狂Java讲义(pdf下载))
+疯狂Java讲义(pdf下载)https://link.zhihu.com/?target=http%3A//www.jb51.net/books/155936.html
 
-[https://link.zhihu.com/?target=http%3A//vdisk.weibo.com/s/drDwwVDaNVbt](《Java核心技术+卷1：基础知识（原书第9版）》)
+《Java核心技术+卷1：基础知识（原书第9版）》https://link.zhihu.com/?target=http%3A//vdisk.weibo.com/s/drDwwVDaNVbt
 
 
 
@@ -305,7 +308,7 @@ Ps:个人建议0基础学java,最好能选择上面的两本书之一作为自�
 
 文 章:
 
-[https://blog.csdn.net/B9Q8e64lO6mm/article/details/80088271](做一个快乐的程序员)
+做一个快乐的程序员https://link.zhihu.com/?target=https%3A//blog.csdn.net/B9Q8e64lO6mm/article/details/80088271
 
 
 
@@ -320,3 +323,24 @@ Ps:个人建议0基础学java,最好能选择上面的两本书之一作为自�
 “我们相信人人都可以成为一个工程师，现在开始，找个师兄，带你入门，掌控自己学习的节奏，学习的路上不再迷茫”。
 
 这里是技能树.IT修真院，成千上万的师兄在这里找到了自己的学习路线，学习透明化，成长可见化，师兄1对1免费指导。
+
+
+点此邀请链接：
+
+https://link.zhihu.com/?target=https%3A//link.jianshu.com/%3Ft%3Dhttp%253A%252F%252Fwww.jnshu.com%252Flogin%252F1%252F22140638
+
+
+------------------------------------
+
+
+
+
+职业选择、求职辅导、学习规划、困难答疑、技术交流等等，都可以加入IT交流群828691304
+
+或者加大师姐微信咨询也可以哟
+
+微信号：it_xzy
+
+技能树.IT修真院http://www.jnshu.com
+
+“我们相信人人都可以成为一个工程师，现在开始，找个师兄，带你入门，学习的路上不再迷茫。这里是技能树.IT修真院，初学者转行到互联网行业的聚集地。"

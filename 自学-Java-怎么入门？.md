@@ -77,7 +77,9 @@
                      4.subeclipse
                      5.jetty:run          
 
-        第八 Jsp   3天
+
+
+ 第八 Jsp   3天
        用到Jsp主要有两个方面，一种是传统的后台程序员套页面的方式，一种是直接生成Json格式的数据。
        受限于Json无法提供SEO，所以在需要SEO的时候还是得提供套页面的方式。
        生成Json的方式有很多种，我还是喜欢用Json tag-lib.      你需要了解的是：
@@ -86,6 +88,7 @@
         3.include
         4.给静态资源加版本号
         5.WEB容器未更新Jsp的时候，Touch一下               
+
 
 你一定不要去学这些：
        1.在Jsp里写任何Java代码，包括但不限于是Mysql         
@@ -252,18 +255,25 @@ Shell的概念很大，所以这里只列出来现阶段你最应该会的东西
   第三十四   JMS
         
 
-   第三十五   Groovy
+ 
+ 
+ 第三十五   Groovy
        
-    第三十六  一致性哈希，BigTable，Cassandra
+  
+ 
+ 第三十六  一致性哈希，BigTable，Cassandra
       
 
-     第三十七  MongoDB
+    
+ 第三十七  MongoDB
       
 
-     第三十八  NIO
+    
+ 第三十八  NIO
      
 
-      第三十九 Socket/WEBSocket
+   
+   第三十九 Socket/WEBSocket
       
 
    
